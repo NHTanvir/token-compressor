@@ -1,0 +1,4 @@
+tests/test_billing.py:42: AssertionError
+FAILED tests/test_billing.py::test_refund_rounds_half_up
+E       AssertionError: assert Decimal('10.00') == Decimal('10.01')
+1 failed, 469 passed

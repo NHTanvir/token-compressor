@@ -1,0 +1,119 @@
+diff --git a/src/app.py b/src/app.py
+index 1111111..2222222 100644
+--- a/src/app.py
++++ b/src/app.py
+@@ -10,30 +10,31 @@ def main():
+ line1 = 1
+ line2 = 2
+ line3 = 3
+ line4 = 4
+ line5 = 5
+ line6 = 6
+ line7 = 7
+ line8 = 8
+ line9 = 9
+ line10 = 10
+ line11 = 11
+ line12 = 12
+ line13 = 13
+-    return old_value()
++    return new_value()
+ tail1 = 1
+ tail2 = 2
+ tail3 = 3
+ tail4 = 4
+ tail5 = 5
+ tail6 = 6
+ tail7 = 7
+ tail8 = 8
+ tail9 = 9
+ tail10 = 10
+ tail11 = 11
+ tail12 = 12
+ tail13 = 13
+ tail14 = 14
+diff --git a/package-lock.json b/package-lock.json
+index 3333333..4444444 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -1,40 +1,40 @@
+-    "resolved": "https://registry.example/pkg-0-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-0-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-1-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-1-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-2-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-2-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-3-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-3-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-4-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-4-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-5-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-5-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-6-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-6-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-7-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-7-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-8-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-8-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-9-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-9-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-10-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-10-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-11-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-11-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-12-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-12-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-13-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-13-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-14-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-14-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-15-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-15-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-16-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-16-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-17-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-17-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-18-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-18-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-19-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-19-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-20-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-20-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-21-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-21-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-22-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-22-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-23-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-23-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-24-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-24-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-25-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-25-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-26-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-26-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-27-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-27-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-28-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-28-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-29-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-29-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-30-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-30-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-31-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-31-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-32-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-32-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-33-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-33-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-34-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-34-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-35-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-35-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-36-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-36-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-37-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-37-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-38-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-38-1.0.1.tgz",
+-    "resolved": "https://registry.example/pkg-39-1.0.0.tgz",
++    "resolved": "https://registry.example/pkg-39-1.0.1.tgz",
