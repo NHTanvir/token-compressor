@@ -1,0 +1,4 @@
+-    return old_value()
++    return new_value()
+@@ -10,30 +10,31 @@ def main():
+diff --git a/package-lock.json b/package-lock.json

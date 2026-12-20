@@ -1,0 +1,2 @@
+src/auth.py:3:
+src/db.py:99:    raise ConnectionError('pool exhausted')

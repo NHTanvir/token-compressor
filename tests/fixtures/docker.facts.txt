@@ -1,0 +1,1 @@
+ERROR worker-2 job id=103250 failed: out of memory (heap 512MB)
